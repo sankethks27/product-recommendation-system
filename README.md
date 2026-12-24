@@ -1,4 +1,15 @@
 # Phase 21 • Project 12 — Product Recommendation System
+
+## Project Results
+
+### Product Recommendation System
+
+![Recommendation Dashboard](screenshots/dashboard.png)
+
+### Recommendation Evaluation
+
+![Evaluation Results](screenshots/evaluation.png)
+
 **Real book-product ratings | Python | Collaborative Filtering | SVD | Matrix Factorization**
 
 Build and evaluate an offline recommender that ranks previously unrated books based on historical explicit reader ratings. A second independent model estimates stars. Books are the product domain; reader preferences are not verified customer purchases.
