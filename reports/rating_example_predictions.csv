@@ -1,0 +1,11 @@
+source_row,user_id,book_id,rating,predicted_rating,cohort,title,authors
+5080058,2664,801,4,3.88292723498,warm,This is Where I Leave You,Jonathan Tropper
+5080157,21534,137,5,4.50549924193,warm,"Outlander (Outlander, #1)",Diana Gabaldon
+5080162,1039,6852,5,3.37058593689,warm,Under the Skin,Michel Faber
+5080170,49713,8059,4,3.82319617157,warm,Fish in a Tree,Lynda Mullaly Hunt
+5080192,2664,1740,2,3.67195284204,warm,In the Unlikely Event,Judy Blume
+5080194,2664,2496,3,3.52189198133,warm,Swamplandia!,Karen Russell
+5080313,13295,3897,5,4.41687153173,warm,Batman: Dark Victory,"Jeph Loeb, Tim Sale"
+5080562,51864,3389,4,3.59672708172,warm,"Girl Online (Girl Online, #1)","Zoe Sugg, Siobhan Curham"
+5080587,49664,904,2,3.73089901531,warm,"Gabriel's Inferno (Gabriel's Inferno, #1)",Sylvain Reynard
+5080785,12873,313,4,3.76372146146,warm,The Light Between Oceans,M.L. Stedman

@@ -1,0 +1,14 @@
+test_01_source_integrity_and_sample (test_project.ProjectTests.test_01_source_integrity_and_sample) ... ok
+test_02_ordered_splits_and_labels (test_project.ProjectTests.test_02_ordered_splits_and_labels) ... ok
+test_03_validation_selection (test_project.ProjectTests.test_03_validation_selection) ... ok
+test_04_history_and_no_future_items (test_project.ProjectTests.test_04_history_and_no_future_items) ... ok
+test_05_ranking_metric_reconciliation (test_project.ProjectTests.test_05_ranking_metric_reconciliation) ... ok
+test_06_saved_ranker_and_cold_start (test_project.ProjectTests.test_06_saved_ranker_and_cold_start) ... ok
+test_07_rating_predictions (test_project.ProjectTests.test_07_rating_predictions) ... ok
+test_08_examples_and_uncertainty (test_project.ProjectTests.test_08_examples_and_uncertainty) ... ok
+test_09_notebook_and_figures (test_project.ProjectTests.test_09_notebook_and_figures) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 4.717s
+
+OK

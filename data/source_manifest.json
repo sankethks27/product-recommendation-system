@@ -1,0 +1,15 @@
+{
+  "dataset": "goodbooks-10k",
+  "author": "Zygmunt Zaj\u0105c",
+  "year": 2017,
+  "dataset_url": "https://github.com/zygmuntz/goodbooks-10k",
+  "citation_url": "https://fastml.com/goodbooks-10k-a-new-dataset-for-book-recommendations/",
+  "source_ratings_url": "https://github.com/zygmuntz/goodbooks-10k/releases/download/v1.0/ratings.zip",
+  "source_books_url": "https://raw.githubusercontent.com/zygmuntz/goodbooks-10k/master/books.csv",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_zip_sha256": "2dd0ea8e800860279d7305e88a481ff12090fe5bb54b1321a3854a3b651ebd2e",
+  "source_books_sha256": "4d21d0e0433128657c752e3a3d0405ac0ec11675d6c70c64cb0abf4ab1acb76a",
+  "sample_csv_sha256": "73ff2880bb3e7dfbc25e5d77f0263e75b8d0e928b5b360f300217e916db4bd3f",
+  "changes": "Original full ratings.zip and books.csv unchanged. Sample all ratings of 2500 deterministic reader IDs, augment with one-based source row, split and relevance indicator; derived ratings, catalog, report data and adapted source data shared under CC BY-SA 4.0. No fabricated data."
+}

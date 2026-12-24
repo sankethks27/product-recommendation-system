@@ -1,0 +1,11 @@
+source_row,user_id,book_id,rating,split,is_relevant,title,authors
+5056577,27,1046,4,validation,1,Modern Romance,"Aziz Ansari, Eric Klinenberg"
+5030957,27,1188,4,validation,1,The 4-Hour Workweek,Timothy Ferriss
+4859977,27,5553,3,validation,0,The First Bad Man,Miranda July
+4859970,27,1385,4,validation,1,The Bone Clocks,David Mitchell
+4815275,27,7537,4,validation,1,Citizen: An American Lyric,Claudia Rankine
+4729535,27,5849,5,validation,1,Daytripper,"Fábio Moon, Gabriel Bá, Craig Thompson, Dave Stewart, Sean Konot"
+4615657,27,4706,5,validation,1,Can't We Talk about Something More Pleasant?,Roz Chast
+4553588,27,1403,3,validation,0,Horns,Joe Hill
+4445095,27,458,5,validation,1,Station Eleven,Emily St. John Mandel
+4369781,27,1009,4,validation,1,The Interestings,Meg Wolitzer

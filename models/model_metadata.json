@@ -1,0 +1,17 @@
+{
+  "ranker": {
+    "artifact": "product_ranker.joblib",
+    "sha256": "176bda21d27c97ed06b36701e6056d5bad227dd593530746bb73994e40da6585",
+    "model": "TruncatedSVD (64 factors)"
+  },
+  "rating_model": {
+    "artifact": "rating_predictor.joblib",
+    "sha256": "0957803dacdf94dc02859d2df80d5c3ec9f74d13fe09f887a0bf262c4a21e0d5",
+    "model": "Regularized bias baseline"
+  },
+  "sklearn_version": "1.8.0",
+  "numpy_version": "2.3.5",
+  "known_catalog": 9616,
+  "history_readers": 2373,
+  "warning": "Trusted joblib only. Historical recommendation score is not probability, rating, price or purchase propensity. Rating predictor is separate."
+}

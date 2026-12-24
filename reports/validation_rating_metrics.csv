@@ -1,0 +1,16 @@
+stage,model,cohort,ratings,rmse,mae,selected
+validation,Regularized bias baseline,all,40912,0.9389777452,0.7443639516,True
+validation,Regularized bias baseline,warm,16500,0.8752237862,0.6875016187,True
+validation,Regularized bias baseline,cold_book,1657,0.9071780501,0.7173603715,True
+validation,Regularized bias baseline,cold_reader,22278,0.9824198844,0.7858494752,True
+validation,Regularized bias baseline,both_cold,477,1.0900101675,0.8675482898,True
+validation,Biased ALS (12 factors),all,40912,0.9683916868,0.7648102329,False
+validation,Biased ALS (12 factors),warm,16500,0.9513808606,0.7381984831,False
+validation,Biased ALS (12 factors),cold_book,1657,0.9071780501,0.7173603715,False
+validation,Biased ALS (12 factors),cold_reader,22278,0.9824198844,0.7858494752,False
+validation,Biased ALS (12 factors),both_cold,477,1.0900101675,0.8675482898,False
+validation,Biased ALS (24 factors),all,40912,0.9592833159,0.7598009102,False
+validation,Biased ALS (24 factors),warm,16500,0.9282188682,0.7257777915,False
+validation,Biased ALS (24 factors),cold_book,1657,0.9071780501,0.7173603715,False
+validation,Biased ALS (24 factors),cold_reader,22278,0.9824198844,0.7858494752,False
+validation,Biased ALS (24 factors),both_cold,477,1.0900101675,0.8675482898,False

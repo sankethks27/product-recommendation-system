@@ -1,0 +1,11 @@
+source_book_id,rank,book_id,shrunk_cosine,shared_likers,title,authors
+1,1,17,0.662717819214,475,"Catching Fire (The Hunger Games, #2)",Suzanne Collins
+1,2,20,0.566721618176,363,"Mockingjay (The Hunger Games, #3)",Suzanne Collins
+1,3,2,0.51307362318,432,"Harry Potter and the Sorcerer's Stone (Harry Potter, #1)","J.K. Rowling, Mary GrandPré"
+1,4,12,0.454006016254,275,"Divergent (Divergent, #1)",Veronica Roth
+1,5,31,0.397930413485,266,The Help,Kathryn Stockett
+1,6,25,0.397586524487,289,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré"
+1,7,16,0.397496938705,262,"The Girl with the Dragon Tattoo (Millennium, #1)","Stieg Larsson, Reg Keeland"
+1,8,3,0.395117133856,219,"Twilight (Twilight, #1)",Stephenie Meyer
+1,9,27,0.378360301256,272,"Harry Potter and the Half-Blood Prince (Harry Potter, #6)","J.K. Rowling, Mary GrandPré"
+1,10,21,0.371717482805,259,"Harry Potter and the Order of the Phoenix (Harry Potter, #5)","J.K. Rowling, Mary GrandPré"

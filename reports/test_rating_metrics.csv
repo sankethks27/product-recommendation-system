@@ -1,0 +1,6 @@
+stage,model,cohort,ratings,rmse,mae
+test,Regularized bias baseline,all,42612,0.8810583151,0.6924500873
+test,Regularized bias baseline,warm,25369,0.8619891457,0.6773992469
+test,Regularized bias baseline,cold_book,3467,0.8663417556,0.6909069492
+test,Regularized bias baseline,cold_reader,13291,0.9191463506,0.7224139075
+test,Regularized bias baseline,both_cold,485,0.9053755140,0.6696164700

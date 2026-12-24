@@ -1,0 +1,21 @@
+user_id,rank,book_id,recommendation_score,method,title,authors,example
+27,1,20,0.499409834306,svd,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,warm_reader
+27,2,135,0.456539830472,svd,"A Storm of Swords (A Song of Ice and Fire, #3)",George R.R. Martin,warm_reader
+27,3,188,0.371804225677,svd,"A Dance with Dragons (A Song of Ice and Fire, #5)",George R.R. Martin,warm_reader
+27,4,165,0.342231640005,svd,"A Feast for Crows (A Song of Ice and Fire, #4)",George R.R. Martin,warm_reader
+27,5,47,0.336526932399,svd,The Book Thief,Markus Zusak,warm_reader
+27,6,68,0.315019772348,svd,The Perks of Being a Wallflower,Stephen Chbosky,warm_reader
+27,7,104,0.289338319199,svd,The Road,Cormac McCarthy,warm_reader
+27,8,146,0.272126289003,svd,The Goldfinch,Donna Tartt,warm_reader
+27,9,144,0.262753004698,svd,"Unbroken: A World War II Story of Survival, Resilience, and Redemption",Laura Hillenbrand,warm_reader
+27,10,192,0.227404817239,svd,"The Name of the Wind (The Kingkiller Chronicle, #1)",Patrick Rothfuss,warm_reader
+3873,1,1,854,popularity_fallback,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,cold_reader
+3873,2,2,793,popularity_fallback,"Harry Potter and the Sorcerer's Stone (Harry Potter, #1)","J.K. Rowling, Mary GrandPré",cold_reader
+3873,3,4,649,popularity_fallback,To Kill a Mockingbird,Harper Lee,cold_reader
+3873,4,25,578,popularity_fallback,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",cold_reader
+3873,5,17,577,popularity_fallback,"Catching Fire (The Hunger Games, #2)",Suzanne Collins,cold_reader
+3873,6,24,567,popularity_fallback,"Harry Potter and the Goblet of Fire (Harry Potter, #4)","J.K. Rowling, Mary GrandPré",cold_reader
+3873,7,7,566,popularity_fallback,The Hobbit,J.R.R. Tolkien,cold_reader
+3873,8,18,566,popularity_fallback,"Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)","J.K. Rowling, Mary GrandPré, Rufus Beck",cold_reader
+3873,9,27,563,popularity_fallback,"Harry Potter and the Half-Blood Prince (Harry Potter, #6)","J.K. Rowling, Mary GrandPré",cold_reader
+3873,10,21,527,popularity_fallback,"Harry Potter and the Order of the Phoenix (Harry Potter, #5)","J.K. Rowling, Mary GrandPré",cold_reader

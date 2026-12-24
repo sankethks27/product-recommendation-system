@@ -1,0 +1,4 @@
+split,ratings,readers,books,relevant_ratings,mean_rating,source_row_min,source_row_max,cold_reader_ratings,cold_book_ratings,known_reader_book_ratings,warm_like_ratings,unreachable_likes
+train,197436,2082,9187,137167,3.9374430195101198,623,4183476,,,,,
+validation,40912,1373,7692,28322,3.924423152131404,4183610,5079992,22755.0,2134.0,16500.0,10920.0,1411.0
+test,42612,1400,7736,29243,3.892471604242936,5080058,5976168,13776.0,3952.0,25369.0,17031.0,2681.0
