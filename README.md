@@ -4,11 +4,7 @@
 
 ### Product Recommendation System
 
-![Recommendation Dashboard](screenshots/dashboard.png)
-
-### Recommendation Evaluation
-
-![Evaluation Results](screenshots/evaluation.png)
+![Recommendation Dashboard](reports/product_recommendation_overview.png)
 
 **Real book-product ratings | Python | Collaborative Filtering | SVD | Matrix Factorization**
 
