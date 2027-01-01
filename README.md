@@ -6,6 +6,10 @@
 
 ![Recommendation Dashboard](reports/product_recommendation_overview.png)
 
+## Streamlit Live Application
+
+https://otwaxnzjksxvxexggcpnd9.streamlit.app/
+
 **Real book-product ratings | Python | Collaborative Filtering | SVD | Matrix Factorization**
 
 Build and evaluate an offline recommender that ranks previously unrated books based on historical explicit reader ratings. A second independent model estimates stars. Books are the product domain; reader preferences are not verified customer purchases.
